@@ -136,7 +136,7 @@ BSC32_SBRS= \
 <<
 
 LINK32=link.exe
-LINK32_FLAGS=kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib wxmswd.lib Xat11Reg.lib vci11un6.lib /nologo /dll /incremental:no /pdb:"$(OUTDIR)\zanthicdrv.pdb" /debug /machine:I386 /def:".\zanthicdrv.def" /out:"$(OUTDIR)\zanthicdrv.dll" /implib:"$(OUTDIR)\zanthicdrv.lib" /pdbtype:sept 
+LINK32_FLAGS=kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib Xat11Reg.lib vci11un6.lib /nologo /dll /incremental:no /pdb:"$(OUTDIR)\zanthicdrv.pdb" /debug /machine:I386 /def:".\zanthicdrv.def" /out:"$(OUTDIR)\zanthicdrv.dll" /implib:"$(OUTDIR)\zanthicdrv.lib" /pdbtype:sept
 DEF_FILE= \
 	".\zanthicdrv.def"
 LINK32_OBJS= \
