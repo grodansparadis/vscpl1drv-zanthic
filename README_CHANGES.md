@@ -7,6 +7,8 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Removed the VSCP submodule; CMake FetchContent supplies the pinned dependency.
+
 ## 26.12.0 - 2026-12-01
 
 - Added a year.month.patch driver version, reported by CanalGetDllVersion.

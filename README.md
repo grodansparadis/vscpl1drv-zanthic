@@ -13,7 +13,6 @@ Requirements:
 
 - CMake 3.20 or newer
 - Visual Studio 2022 with the C++ workload and Windows SDK
-- Git, to fetch VSCP with CMake FetchContent
 
 Configure and build a 64-bit Release DLL from a Developer PowerShell or Command
 Prompt:
@@ -25,8 +24,8 @@ cmake --build build --config Release
 
 The DLL is written to `build/Release/vscpl1_zanthicdrv.dll`. To build 32-bit,
 replace `x64` with `Win32` in the configure command. CMake fetches the VSCP
-source during configuration; no manual VSCP checkout or wxWidgets installation
-is needed.
+source from a pinned, SHA-256-verified archive during configuration; no Git
+submodule, manual VSCP checkout, or wxWidgets installation is needed.
 
 
 Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB - MIT license.
