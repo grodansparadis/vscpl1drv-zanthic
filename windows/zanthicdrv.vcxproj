@@ -309,7 +309,7 @@ copy  /Y "$(OutDir)/$(TargetName).lib" "$(VSCP_INSTALL)\files\drivers\$(Platform
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="..\..\..\common\canal.h" />
-    <ClInclude Include="..\..\..\common\canal_macro.h" />
+    <ClInclude Include="..\..\..\common\canal-macro.h" />
     <ClInclude Include="..\common\dlldrvobj.h" />
     <ClInclude Include="..\..\..\..\common\dllist.h" />
     <ClInclude Include="..\common\zanthicobj.h" />

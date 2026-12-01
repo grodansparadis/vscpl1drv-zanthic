@@ -11,12 +11,14 @@ include(FetchContent)
 if(POLICY CMP0169)
     cmake_policy(SET CMP0169 OLD)
 endif()
+if(POLICY CMP0135)
+    cmake_policy(SET CMP0135 NEW)
+endif()
 
 FetchContent_Declare(
     vscp
-    GIT_REPOSITORY https://github.com/grodansparadis/vscp.git
-    GIT_TAG master
-    GIT_SHALLOW TRUE
+    URL https://codeload.github.com/grodansparadis/vscp/tar.gz/27e09e6e035b9ce53a6b971add3b74be2fd30884
+    URL_HASH SHA256=d53f8ea6efd65baa1cc446d0a3459d3ab12a23d6b3edeb5ece092a2c6b2cbe69
 )
 FetchContent_GetProperties(vscp)
 if(NOT vscp_POPULATED)
