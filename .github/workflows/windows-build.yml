@@ -13,3 +13,11 @@ jobs:
         run: cmake -S . -B build -A x64
       - name: Build
         run: cmake --build build --config Release
+      - name: Upload Windows build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: vscpl1-zanthic-windows-x64
+          path: |
+            build/Release/vscpl1_zanthicdrv.dll
+            build/Release/vscpl1_zanthicdrv.lib
+          if-no-files-found: error
