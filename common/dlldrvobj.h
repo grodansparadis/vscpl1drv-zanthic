@@ -26,9 +26,6 @@
 
 #include "../common/zanthicobj.h"
 
-// This is the version info for this DLL - Change to your own value
-#define DLL_VERSION		0x000001
-
 // This is the vendor string - Change to your own value
 #define CANAL_DLL_VENDOR "Grodans Paradis AB, Sweden, http://www.grodansparadis.com"
                             

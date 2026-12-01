@@ -32,6 +32,7 @@
 #include <stdlib.h>
 
 #include "../common/dlldrvobj.h"
+#include "../common/version.h"
 #include "../common/zanthicobj.h"
 
 static HANDLE hThisInstDll = NULL;
@@ -291,7 +292,7 @@ extern "C" unsigned long WINAPI EXPORT CanalGetDllVersion( void )
 extern "C" unsigned long CanalGetDllVersion( void )
 #endif
 {
-    return DLL_VERSION;
+    return DRIVER_VERSION;
 }
 
 ///////////////////////////////////////////////////////////////////////////////
