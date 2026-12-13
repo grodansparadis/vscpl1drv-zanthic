@@ -1,5 +1,8 @@
 # vscpl1drv-zanthic
 
+**Documentation:** <https://grodansparadis.github.io/vscpl1drv-zanthic/>
+
+
 [![License](https://img.shields.io/github/license/grodansparadis/vscpl1drv-zanthic)](LICENSE)
 [![Windows build](https://github.com/grodansparadis/vscpl1drv-zanthic/actions/workflows/windows-build.yml/badge.svg)](https://github.com/grodansparadis/vscpl1drv-zanthic/actions/workflows/windows-build.yml)
 
