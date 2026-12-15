@@ -32,3 +32,10 @@ submodule, manual VSCP checkout, or wxWidgets installation is needed.
 
 
 Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB - MIT license.
+
+## Manual as PDF
+
+The whole manual is available as a PDF:
+[vscpl1drv-zanthic.pdf](https://github.com/grodansparadis/vscpl1drv-zanthic/releases/download/docs-latest/vscpl1drv-zanthic.pdf) (latest, made from the docs on master).
+Every release includes the PDF manual of its own version, made by the
+**PDF manual** workflow; see [docs/tools/README.md](docs/tools/README.md).

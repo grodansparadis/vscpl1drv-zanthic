@@ -35,3 +35,6 @@
 
 # Codacy tooling
 .codacy/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/vscpl1drv-zanthic.pdf
