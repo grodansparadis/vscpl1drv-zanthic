@@ -17,8 +17,8 @@ endif()
 
 FetchContent_Declare(
     vscp
-    URL https://codeload.github.com/grodansparadis/vscp/tar.gz/27e09e6e035b9ce53a6b971add3b74be2fd30884
-    URL_HASH SHA256=d53f8ea6efd65baa1cc446d0a3459d3ab12a23d6b3edeb5ece092a2c6b2cbe69
+    URL https://codeload.github.com/grodansparadis/vscp/tar.gz/b77097bc44cb4b210497d453f82ad177edae2f62
+    URL_HASH SHA256=c01641ab0b1507a8631e4251d1d88369169508de71dc08311d5e6dd86d3d7b02
 )
 FetchContent_GetProperties(vscp)
 if(NOT vscp_POPULATED)
