@@ -2,7 +2,9 @@ name: Windows build
 
 on:
   push:
+    branches: ['**'] # Tags are built by release.yml
   pull_request:
+  workflow_call: # From release.yml
 
 jobs:
   build:
