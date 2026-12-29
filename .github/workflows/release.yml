@@ -112,6 +112,11 @@ jobs:
         run: |
           set -euo pipefail
           mkdir dist
+          # A single artifact is unpacked straight into artifacts/: give its
+          # files a folder of their own, as the loops below expect
+          for f in artifacts/*; do
+            if [ -f "$f" ]; then mkdir -p artifacts/windows && mv "$f" artifacts/windows/; fi
+          done
           # Each build's checksums are checked in its own folder; then all
           # files go to dist/. A name that is in more than one build with
           # different contents (one library per architecture) gets the
