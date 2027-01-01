@@ -31,7 +31,7 @@ source from a pinned, SHA-256-verified archive during configuration; no Git
 submodule, manual VSCP checkout, or wxWidgets installation is needed.
 
 
-Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB - MIT license.
+Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB - MIT license.
 
 ## Manual as PDF
 

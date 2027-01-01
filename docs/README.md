@@ -17,4 +17,4 @@ Works and other [CANAL](https://grodansparadis.github.io/vscp-doc-canal) hosts c
 | `common/zanthicobj.cpp` | The driver object: talks to the adapter through the EZ-USB driver. |
 
 
-Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB. MIT license.
+Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB. MIT license.
